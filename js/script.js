@@ -157,7 +157,7 @@ let tipoNumero = numero % 2 === 0 ? 'PAR' : 'ÍMPAR';
 const parMensagem = `O número ${numero} é classificado como ${tipoNumero}.`;
 console.log(parMensagem)
 
-const quantidadeEstoque = 1;
+const quantidadeEstoque = 0;
 
 let avisoEstoque = quantidadeEstoque > 0? "✅ Em Estoque" : "❌ Esgotado";
 
